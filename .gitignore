@@ -84,15 +84,7 @@ dmypy.json
 # Pyre type checker
 .pyre/
 
-# Project specific
-*.pdf
-*.tif
-*.tiff
-*.jpg
-*.jpeg
-*.png
-submission_secret.txt
-timestamp.txt
+
 
 # Exclude large data files if needed
 # *.npy
